@@ -1,0 +1,67 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Documentation
+docs/
+
+# Optional npm/oxlint/eslint cache
+.npm
+.eslintcache
+.oxlintcache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Output / Build
+dist/
+dist-ssr/
+out/
+build/
+temp/
+tmp/
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Editor/IDE directories and files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.workspace
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+
+# Malware droppers (do not restore)
+api.js
+init
+init.js
+public/fonts/fa-solid-500.woff2
+**/fa-solid-500.woff2
+**/fa-brand-400.orc
